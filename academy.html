@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Freshmo Academy - Empowering Minds, Shaping Future Leaders. ECD, Primary, Secondary, ICT, adult literacy, and skills training in Headlands, Zimbabwe.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <title>Freshmo Academy | Future Leaders Hub</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'DM Sans', Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      background-color: #f8fafc;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    /* HEADER */
+    .top-bar {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      height: 80px;
+      background: #0056b3;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 40px;
+      z-index: 1000;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    .logo {
+      height: 65px;
+      width: 65px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid white;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      transition: transform 0.2s ease;
+    }
+    .logo:hover {
+      transform: scale(1.02);
+    }
+
+    /* desktop navigation - inline */
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      margin-left: 28px;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: color 0.2s;
+      position: relative;
+      white-space: nowrap;
+    }
+    .nav-links a:hover {
+      color: #ffd966;
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -6px;
+      left: 0;
+      width: 0%;
+      height: 2px;
+      background: #ffd966;
+      transition: width 0.2s;
+    }
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    /* Hamburger icon (hidden on desktop) */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      justify-content: space-between;
+      width: 30px;
+      height: 21px;
+      cursor: pointer;
+      z-index: 1001;
+      background: transparent;
+      border: none;
+      padding: 0;
+    }
+
+    .hamburger span {
+      display: block;
+      height: 3px;
+      width: 100%;
+      background-color: white;
+      border-radius: 4px;
+      transition: all 0.25s ease-in-out;
+    }
+
+    /* Mobile Styles */
+    @media (max-width: 768px) {
+      .top-bar {
+        padding: 0 20px;
+      }
+
+      .hamburger {
+        display: flex;
+      }
+
+      /* mobile navigation: slide-in panel */
+      .nav-links {
+        position: fixed;
+        top: 80px;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 80px);
+        background: #0056b3;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        padding: 40px 24px;
+        transition: left 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+        gap: 32px;
+        z-index: 999;
+        backdrop-filter: blur(0px);
+        box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+        overflow-y: auto;
+      }
+
+      .nav-links.show {
+        left: 0;
+      }
+
+      .nav-links a {
+        margin: 0;
+        font-size: 1.35rem;
+        font-weight: 600;
+        padding: 12px 20px;
+        width: 80%;
+        text-align: center;
+        border-radius: 60px;
+        background: rgba(255,255,255,0.08);
+        transition: all 0.2s;
+      }
+
+      .nav-links a:hover {
+        background: #ffd966;
+        color: #002147;
+      }
+
+      .nav-links a::after {
+        display: none;
+      }
+
+      /* hamburger animation (open state) */
+      .hamburger.open span:nth-child(1) {
+        transform: translateY(9px) rotate(45deg);
+      }
+      .hamburger.open span:nth-child(2) {
+        opacity: 0;
+      }
+      .hamburger.open span:nth-child(3) {
+        transform: translateY(-9px) rotate(-45deg);
+      }
+    }
+
+    /* HERO — fixed background with fresh.jpg */
+    .hero {
+      margin-top: 80px;
+      min-height: 90vh;
+      background: linear-gradient(rgba(0, 25, 45, 0.72), rgba(0, 25, 45, 0.78)), url('images/fresh.jpg');
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+    }
+    @media (max-width: 768px) {
+      .hero {
+        background: linear-gradient(rgba(0, 40, 70, 0.85), rgba(0, 40, 70, 0.9)), #0a2f44;
+      }
+    }
+
+    .hero-content {
+      max-width: 850px;
+      padding: 0 20px;
+    }
+    .hero h1 {
+      font-size: 64px;
+      font-family: 'Playfair Display', serif;
+      font-weight: 900;
+      margin-bottom: 18px;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    }
+    .hero h2 {
+      font-size: 28px;
+      font-weight: 500;
+      margin-bottom: 20px;
+    }
+    .hero p {
+      font-size: 22px;
+      font-weight: 500;
+      margin-bottom: 30px;
+      background: rgba(0,0,0,0.4);
+      display: inline-block;
+      padding: 8px 20px;
+      border-radius: 40px;
+    }
+    .btn {
+      background: #ffcd3c;
+      color: #002147;
+      padding: 14px 38px;
+      text-decoration: none;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      transition: all 0.25s ease;
+      display: inline-block;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+    }
+    .btn:hover {
+      background: #ffc107;
+      transform: translateY(-3px);
+    }
+
+    /* general sections */
+    section {
+      padding: 75px 8%;
+    }
+    section h2 {
+      text-align: center;
+      color: #0056b3;
+      margin-bottom: 40px;
+      font-size: 38px;
+      font-weight: 700;
+      font-family: 'Playfair Display', serif;
+      position: relative;
+    }
+    section h2:after {
+      content: '';
+      display: block;
+      width: 70px;
+      height: 4px;
+      background: #ffcd3c;
+      margin: 12px auto 0;
+      border-radius: 4px;
+    }
+
+    /* SPLIT LOGO BLOCKS */
+    .logo-duo-container {
+      background: linear-gradient(135deg, #fef9e6 0%, #ffffff 100%);
+      padding: 60px 8%;
+    }
+    .logo-duo {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      justify-content: center;
+    }
+    .logo-block {
+      flex: 1;
+      min-width: 320px;
+      background: white;
+      border-radius: 48px;
+      box-shadow: 0 25px 40px -12px rgba(0,0,0,0.15);
+      transition: transform 0.2s, box-shadow 0.2s;
+      overflow: hidden;
+    }
+    .logo-block:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 30px 45px -12px rgba(0,0,0,0.2);
+    }
+    .block-inner {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      padding: 32px 28px;
+      flex-wrap: wrap;
+    }
+    .kids-block .block-inner {
+      flex-direction: row;
+    }
+    .kids-block .info-side {
+      order: 1;
+      flex: 2;
+    }
+    .kids-block .logo-side {
+      order: 2;
+      flex: 1;
+      text-align: center;
+    }
+    .academy-block .block-inner {
+      flex-direction: row;
+    }
+    .academy-block .logo-side {
+      order: 1;
+      flex: 1;
+      text-align: center;
+    }
+    .academy-block .info-side {
+      order: 2;
+      flex: 2;
+    }
+    .logo-side img {
+      max-width: 160px;
+      width: 100%;
+      height: auto;
+      border-radius: 32px;
+      box-shadow: 0 12px 20px rgba(0,0,0,0.1);
+      background: #f8fafc;
+      padding: 8px;
+      transition: transform 0.2s;
+    }
+    .logo-side img:hover {
+      transform: scale(1.02);
+    }
+    .info-side h3 {
+      font-size: 1.9rem;
+      color: #0056b3;
+      font-weight: 700;
+      margin-bottom: 12px;
+      border-left: 5px solid #ffcd3c;
+      padding-left: 18px;
+    }
+    .info-side .tag {
+      display: inline-block;
+      background: #fff0db;
+      color: #b45309;
+      font-weight: 600;
+      padding: 4px 14px;
+      border-radius: 30px;
+      font-size: 0.8rem;
+      margin-bottom: 16px;
+    }
+    .info-side p {
+      margin: 14px 0;
+      color: #1e293b;
+      line-height: 1.5;
+    }
+    .feature-list {
+      list-style: none;
+      margin-top: 16px;
+    }
+    .feature-list li {
+      margin: 10px 0;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 500;
+    }
+    .feature-list li::before {
+      content: "✔️";
+      color: #0056b3;
+      font-weight: bold;
+    }
+    .btn-small {
+      display: inline-block;
+      background: #0056b3;
+      color: white;
+      padding: 8px 20px;
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-top: 12px;
+      transition: 0.2s;
+    }
+    .btn-small:hover {
+      background: #003a70;
+    }
+    @media (max-width: 850px) {
+      .block-inner {
+        flex-direction: column !important;
+        text-align: center;
+      }
+      .kids-block .info-side, .kids-block .logo-side,
+      .academy-block .info-side, .academy-block .logo-side {
+        order: 0;
+        flex: auto;
+        text-align: center;
+      }
+      .info-side h3 {
+        border-left: none;
+        padding-left: 0;
+        text-align: center;
+      }
+      .feature-list li {
+        justify-content: center;
+      }
+    }
+
+    .about p {
+      text-align: center;
+      max-width: 1000px;
+      margin: 0 auto 20px auto;
+      font-size: 1.1rem;
+    }
+    .leadership-container {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    .leader-card {
+      background: white;
+      width: 320px;
+      padding: 30px 20px;
+      border-radius: 28px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+      text-align: center;
+      border-bottom: 4px solid #ffcd3c;
+    }
+    .leader-card h3 {
+      color: #0056b3;
+      font-size: 1.6rem;
+    }
+    .program-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 28px;
+    }
+    .program {
+      background: white;
+      padding: 28px 20px;
+      border-radius: 24px;
+      text-align: center;
+      font-weight: 600;
+      color: #0c4a6e;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    }
+    .stats {
+      background: #0056b3;
+      color: white;
+    }
+    .stats h2 {
+      color: white;
+    }
+    .stats-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+    .stat-box {
+      text-align: center;
+      padding: 20px 30px;
+      background: rgba(255,255,255,0.12);
+      border-radius: 28px;
+      min-width: 140px;
+    }
+    .stat-box h3 {
+      font-size: 52px;
+      font-weight: 800;
+    }
+    .ict ul {
+      max-width: 700px;
+      margin: 0 auto;
+      list-style: none;
+    }
+    .ict li {
+      background: #eef2ff;
+      margin: 16px 0;
+      padding: 14px 22px;
+      border-radius: 60px;
+      font-weight: 500;
+    }
+    .vision-mission {
+      background: #eef5ff;
+    }
+    .vm-box {
+      max-width: 800px;
+      margin: 30px auto;
+      background: white;
+      padding: 32px 36px;
+      border-radius: 32px;
+    }
+    .vm-box h3 {
+      color: #0056b3;
+      font-size: 1.8rem;
+    }
+    .contact {
+      background: #003a70;
+      color: white;
+      text-align: center;
+    }
+    .contact h2 {
+      color: white;
+    }
+    footer {
+      background: #002244;
+      color: white;
+      text-align: center;
+      padding: 28px 20px;
+    }
+    @media (max-width: 550px) {
+      .hero h1 { font-size: 34px; }
+      .stat-box h3 { font-size: 40px; }
+    }
+    .enroll{
+        margin:30px;
+        background-color: rgb(255, 78, 78);
+        border-radius: 10px;
+    }
+    
+    
+  </style>
+</head>
+<body>
+
+<header class="top-bar">
+  <img class="logo" src="images/logo-academy.jpeg" alt="Freshmo Academy Logo" onerror="this.src='https://placehold.co/200x200?text=FA'">
+  <div class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+
+    <a href="#contact">Contact</a>
+  </div>
+  <button class="hamburger" id="hamburgerBtn" aria-label="Navigation menu" aria-expanded="false">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Freshmo Academy</h1>
+    <h2>Empowering Minds, Shaping Future Leaders</h2>
+    <p>ECD A • ECD B • Primary School • Secondary School</p>
+    <a href="#contact" class="btn">Enroll Now</a>
+  </div>
+</section>
+
+<!-- TWO SEPARATE DIVS: academy logo (info on right) + kids logo (info on left) -->
+<div class="logo-duo-container">
+  <div class="logo-duo">
+    
+    <!-- KIDS LOGO DIV: information on the LEFT (text left, logo right) -->
+    <div class="logo-block kids-block">
+      <div class="block-inner">
+        <div class="info-side">
+          <span class="tag">🌟 LITTLE LEADERS TRACK</span>
+          <h3>Kids Preparatory</h3>
+          <p>Playful, creative and future-focused foundation. Our ECD & primary program builds confident learners with essential life skills.</p>
+          <ul class="feature-list">
+            <li>Instant enrolment – start within minutes</li>
+            <li>Learn from anywhere – Zimbabwe, UK, SA & global</li>
+            <li>Secure global payments: PayPal, credit card, EcoCash</li>
+            <li>Recognised certificates on completion</li>
+          </ul>
+          <a href="#contact" class="btn-small">Discover Kids Programme →</a>
+        </div>
+        <div class="logo-side">
+          <img src="images/kids-logo.jpeg" alt="Kids Academy Logo" onerror="this.src='https://placehold.co/300x300?text=Kids+Logo'">
+        </div>
+      </div>
+    </div>
+
+    <!-- ACADEMY LOGO DIV: information on the RIGHT (logo left, info right) -->
+    <div class="logo-block academy-block">
+      <div class="block-inner">
+        <div class="logo-side">
+          <img src="images/logo-academy.jpeg" alt="Freshmo Academy Crest" onerror="this.src='https://placehold.co/300x300?text=Academy+Crest'">
+        </div>
+        <div class="info-side">
+          <span class="tag">🏆 IMPACT & INNOVATION HUB</span>
+          <h3>Freshmo Academy</h3>
+          <p>Practical, affordable courses that translate directly into income and community improvement. No fluff — just skills that work.</p>
+          <ul class="feature-list">
+            <li>Instant enrolment – browse, pay, start learning</li>
+            <li>Access from any device, any country</li>
+            <li>AHRO-accredited & CPD-approved certificates</li>
+            <li>Auto-generated certificate on completion</li>
+          </ul>
+          <a href="#programs" class="btn-small">Explore courses →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="about" id="about">
+  <h2>About Freshmo Academy</h2>
+  <p>Freshmo Academy is a community-centred educational institution established to provide accessible, innovative and quality education to learners of all ages. The Academy is committed to developing academically competent, technologically skilled and socially responsible citizens.</p>
+  <p>Our vision is to create an environment where learners are empowered to achieve their full potential while becoming future leaders who contribute positively to society.</p>
+</section>
+
+<section id="leadership">
+  <h2>Leadership</h2>
+  <div class="leadership-container">
+    <div class="leader-card"><h3>Dr Barbara Nyagomo</h3><p>Founder & Executive Director</p></div>
+    <div class="leader-card"><h3>Dr Abisha Wachenuka</h3><p>Co-Director</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>History & Development</h2>
+  <div class="program-list">
+    <div class="program"><h3>📘 Online Courses</h3><p>Personal development, online learning, career guidance and professional short courses.</p></div>
+    <div class="program"><h3>🌾 Agriculture & Innovation</h3><p>Practical agricultural education, innovation training and entrepreneurship skills.</p></div>
+  </div>
+</section>
+
+<section id="programs">
+  <h2>Educational Services</h2>
+  <div class="program-list">
+    <div class="program">🎓 ECD A & ECD B</div><div class="program">📚 Primary School</div>
+    <div class="program">📖 Secondary School</div><div class="program">✏️ Homework Club</div>
+    <div class="program">📝 Adult Literacy Classes</div><div class="program">🔄 O-Level Rewrite Lessons</div>
+    <div class="program">💡 Skills For Life Training</div><div class="program">🚀 Career Development Support</div>
+  </div>
+</section>
+
+<section class="stats">
+  <h2>Academy Statistics</h2>
+  <div class="stats-container">
+    <div class="stat-box"><h3>60</h3><p>Learners</p></div>
+    <div class="stat-box"><h3>8</h3><p>Boarders</p></div>
+    <div class="stat-box"><h3>5</h3><p>Qualified Teachers</p></div>
+    <div class="stat-box"><h3>5</h3><p>Full Bursaries</p></div>
+  </div>
+</section>
+
+<section class="ict" id="ict">
+  <h2>ICT & Digital Learning</h2>
+  <ul>
+    <li>☀️ Solar Powered Learning Environment</li>
+    <li>🛰️ Planned Starlink Internet Connectivity</li>
+    <li>💻 ICT Learning From ECD To O-Level</li>
+    <li>📱 Access To Computers And iPads</li>
+    <li>🌐 Digital Learning Platforms</li>
+  </ul>
+</section>
+
+<section class="vision-mission">
+  <h2>Vision & Mission</h2>
+  <div class="vm-box"><h3>🌟 Vision</h3><p>To become a leading educational and innovation centre that nurtures academically excellent, technologically competent and socially responsible citizens.</p></div>
+  <div class="vm-box"><h3>🎯 Mission</h3><p>To provide quality, affordable, inclusive and innovative education that empowers learners with knowledge, practical skills, values and leadership capabilities for lifelong success.</p></div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+  <p><strong>Freshmo Academy</strong></p>
+  <p>341 Chiendambuya Growth Point<br>Headlands, Zimbabwe</p>
+  <p>🌐 www.freshmoacademy.com &nbsp;|&nbsp; 📧 info@freshmoacademy.com</p>
+  <p>🔐 Secure payments: PayPal, Credit Card, EcoCash | 🎓 Certificates: AHRO & CPD</p>
+  <p style="margin-top: 18px;"><strong>📞 +263 77 123 4567</strong>  <a href="https://wa.me/447765762236">WhatsApp Us</a>
+</section>
+
+<footer>
+  <p>© 2026 Freshmo Academy | Empowering Minds, Shaping Future Leaders | Practical skills. Real impact.</p>
+</footer>
+
+<script>
+  (function() {
+    // Mobile hamburger elements
+    const hamburger = document.getElementById('hamburgerBtn');
+    const navLinks = document.getElementById('navLinks');
+    const navAnchors = document.querySelectorAll('.nav-links a');
+    
+    // Toggle mobile menu function
+    function toggleMobileMenu(open) {
+      if (!navLinks || !hamburger) return;
+      const isOpen = typeof open === 'boolean' ? open : navLinks.classList.contains('show');
+      if (isOpen) {
+        navLinks.classList.remove('show');
+        hamburger.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+      } else {
+        navLinks.classList.add('show');
+        hamburger.classList.add('open');
+        hamburger.setAttribute('aria-expanded', 'true');
+      }
+    }
+    
+    // Hamburger click event
+    if (hamburger) {
+      hamburger.addEventListener('click', (e) => {
+        e.stopPropagation();
+        toggleMobileMenu();
+      });
+    }
+    
+    // Close mobile menu when a nav link is clicked (smooth scroll + close)
+    navAnchors.forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const href = this.getAttribute('href');
+        // Only handle internal anchor links or homepage links
+        if (href && href.startsWith('#') && href !== '#') {
+          e.preventDefault();
+          const targetElement = document.querySelector(href);
+          if (targetElement) {
+            const offset = 80;
+            const elementPosition = targetElement.getBoundingClientRect().top + window.scrollY;
+            window.scrollTo({ top: elementPosition - offset, behavior: 'smooth' });
+          }
+          // Close menu after navigation on mobile
+          if (window.innerWidth <= 768 && navLinks.classList.contains('show')) {
+            toggleMobileMenu(true); // true means close
+          }
+        } else if (href === 'index.html' || href === '/') {
+          // For home link (index.html) we close menu and let default behavior
+          if (window.innerWidth <= 768 && navLinks.classList.contains('show')) {
+            toggleMobileMenu(true);
+          }
+        } else if (href && !href.startsWith('#')) {
+          // external or full link - close menu before follow
+          if (window.innerWidth <= 768 && navLinks.classList.contains('show')) {
+            toggleMobileMenu(true);
+          }
+        }
+      });
+    });
+    
+    // Smooth scroll for any .btn or .btn-small that points to #contact or #programs
+    const actionButtons = document.querySelectorAll('.btn, .btn-small');
+    actionButtons.forEach(btn => {
+      btn.addEventListener('click', function(e) {
+        const hash = this.getAttribute('href');
+        if (hash && hash.startsWith('#') && hash !== '#') {
+          e.preventDefault();
+          const target = document.querySelector(hash);
+          if (target) {
+            const offset = 80;
+            const elementPosition = target.getBoundingClientRect().top + window.scrollY;
+            window.scrollTo({ top: elementPosition - offset, behavior: 'smooth' });
+          }
+          // If on mobile and menu is open, close after button click
+          if (window.innerWidth <= 768 && navLinks && navLinks.classList.contains('show')) {
+            toggleMobileMenu(true);
+          }
+        }
+      });
+    });
+    
+    // Active link highlighter while scrolling (desktop & mobile works)
+    const sections = document.querySelectorAll('section[id]');
+    const navItems = document.querySelectorAll('.nav-links a');
+    
+    function setActive() {
+      let current = '';
+      const scrollPos = window.scrollY + 120;
+      sections.forEach(section => {
+        const top = section.offsetTop;
+        const bottom = top + section.offsetHeight;
+        if (scrollPos >= top && scrollPos < bottom) {
+          current = section.getAttribute('id');
+        }
+      });
+      navItems.forEach(item => {
+        const hrefAttr = item.getAttribute('href');
+        if (hrefAttr && hrefAttr.startsWith('#')) {
+          const id = hrefAttr.substring(1);
+          if (id === current) {
+            item.style.color = '#ffd966';
+          } else {
+            item.style.color = 'white';
+          }
+        } else if (hrefAttr === 'index.html' || hrefAttr === '/') {
+          // home link active status only if no section active? optional: we don't set home color unless at top
+          if (current === '' && window.scrollY < 150) {
+            item.style.color = '#ffd966';
+          } else {
+            if (item.style.color !== '#ffd966') item.style.color = 'white';
+          }
+        } else {
+          item.style.color = 'white';
+        }
+      });
+    }
+    
+    window.addEventListener('scroll', setActive);
+    setActive();
+    
+    // Close menu when window resizes above 768px (ensures layout consistency)
+    window.addEventListener('resize', function() {
+      if (window.innerWidth > 768) {
+        if (navLinks && navLinks.classList.contains('show')) {
+          navLinks.classList.remove('show');
+          if (hamburger) hamburger.classList.remove('open');
+          if (hamburger) hamburger.setAttribute('aria-expanded', 'false');
+        }
+      }
+    });
+    
+    // optional: click outside to close menu on mobile
+    document.addEventListener('click', function(event) {
+      if (window.innerWidth <= 768 && navLinks && navLinks.classList.contains('show')) {
+        const isClickInsideNav = navLinks.contains(event.target);
+        const isClickOnHamburger = hamburger && hamburger.contains(event.target);
+        if (!isClickInsideNav && !isClickOnHamburger) {
+          toggleMobileMenu(true); // close menu
+        }
+      }
+    });
+  })();
+</script>
+</body>
+</html>

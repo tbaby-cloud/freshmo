@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Freshmo Academy — Online Courses | Instant Access | Certificates</title>
+<meta name="description" content="CPD-accredited online courses in agribusiness, healthcare and life skills. Instant access, same-day certificate download. Enrol from $0. Freshmo Academy Zimbabwe.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+ <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/logo.jpeg">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+    
+
+<style>
+/* ─────────────────────────────────────────────
+   RESET & ROOT
+───────────────────────────────────────────── */ 
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+:root{
+  --g9:#0d2818;
+  --g8:#144225;
+  --g7:#1a5c33;
+  --g6:#217a43;
+  --g5:#28a358;
+  --g4:#4db87a;
+  --g2:#a8dfc0;
+  --g1:#e8f7ef;
+  --gold:#c8920f;
+  --gold-l:#f0b429;
+  --orange:#e06420;
+  --white:#ffffff;
+  --gray-f:#f8f9fa;
+  --gray-e:#eef0f2;
+  --gray-d:#dee2e6;
+  --gray-9:#949ea8;
+  --gray-6:#5a6473;
+  --gray-2:#1e2530;
+  --text:#1e2530;
+  --muted:#5a6473;
+  --r:10px;
+  --r-lg:16px;
+  --r-xl:22px;
+  --sh:0 2px 12px rgba(0,0,0,.07);
+  --sh-md:0 6px 28px rgba(0,0,0,.1);
+  --sh-lg:0 16px 56px rgba(0,0,0,.14);
+  --tr:.2s ease;
+}
+body{font-family:'DM Sans',system-ui,sans-serif;color:var(--text);background:#fff;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+ul{list-style:none}
+
+/* ─────────────────────────────────────────────
+   UTILITIES
+───────────────────────────────────────────── */
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.serif{font-family:'DM Serif Display',Georgia,serif}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;padding:.72rem 1.6rem;border-radius:50px;font-weight:600;font-size:.88rem;cursor:pointer;transition:var(--tr);white-space:nowrap;border:2px solid transparent;font-family:'DM Sans',sans-serif}
+.btn:hover{transform:translateY(-2px)}
+.btn-green{background:var(--g7);color:#fff;border-color:var(--g7)}
+.btn-green:hover{background:var(--g6);box-shadow:0 6px 22px rgba(26,92,51,.35)}
+.btn-gold{background:var(--gold);color:#fff;border-color:var(--gold)}
+.btn-gold:hover{background:var(--gold-l);box-shadow:0 6px 22px rgba(200,146,15,.35)}
+.btn-orange{background:var(--orange);color:#fff;border-color:var(--orange)}
+.btn-orange:hover{background:#c8581a;box-shadow:0 6px 22px rgba(224,100,32,.35)}
+.btn-white{background:#fff;color:var(--g8);border-color:#fff}
+.btn-white:hover{background:var(--g1)}
+.btn-outline-white{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-outline-white:hover{background:rgba(255,255,255,.12);border-color:#fff}
+.btn-outline-green{background:transparent;color:var(--g7);border-color:var(--g7)}
+.btn-outline-green:hover{background:var(--g1)}
+.btn-lg{padding:.9rem 2rem;font-size:.95rem}
+.btn-xl{padding:1rem 2.3rem;font-size:1rem;font-weight:700}
+.btn-sm{padding:.5rem 1.1rem;font-size:.8rem}
+
+/* Tags */
+.tag{display:inline-flex;align-items:center;gap:.28rem;padding:.22rem .65rem;border-radius:50px;font-size:.68rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+.tag-health{background:#dbeafe;color:#1e40af}
+.tag-agri{background:#fef3c7;color:#92400e}
+.tag-skills{background:#ede9fe;color:#5b21b6}
+.tag-free{background:#dcfce7;color:#166534}
+
+/* Section labels */
+.eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--g6)}
+.sec-h{font-family:'DM Serif Display',serif;font-size:clamp(1.9rem,3.8vw,2.8rem);line-height:1.15;color:var(--gray-2)}
+.sec-h em{color:var(--g7);font-style:normal}
+.sec-p{font-size:.97rem;color:var(--muted);line-height:1.78;margin-top:.6rem}
+
+/* ─────────────────────────────────────────────
+   ANNOUNCEMENT BAR  (Caredemy-style top strip)
+───────────────────────────────────────────── */
+.ann{background:var(--g9);color:#fff;text-align:center;padding:.52rem 1rem;font-size:.78rem;font-weight:500;letter-spacing:.01em;display:flex;align-items:center;justify-content:center;gap:.5rem;flex-wrap:wrap}
+.ann strong{font-weight:700}
+.ann a{color:var(--gold-l);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.ann-dot{width:6px;height:6px;border-radius:50%;background:var(--g4);animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
+
+/* ─────────────────────────────────────────────
+   NAVBAR
+───────────────────────────────────────────── */
+header{background:#fff;border-bottom:1px solid var(--gray-d);position:sticky;top:0;z-index:200;box-shadow:0 1px 0 var(--gray-e)}
+.nav{display:flex;align-items:center;height:66px;gap:1.5rem}
+.logo{display:flex;align-items:center;gap:.65rem;flex-shrink:0}
+.logo-img{width:38px;height:38px;border-radius:9px;object-fit:cover;border:2px solid var(--g2)}
+.logo-text{line-height:1.15}
+.logo-name{font-family:'DM Serif Display',serif;font-size:1.07rem;color:var(--g9)}
+.logo-sub{font-size:.6rem;color:var(--gray-9);font-weight:600;letter-spacing:.07em;text-transform:uppercase}
+.nav-links{display:flex;align-items:center;gap:.1rem;flex:1;justify-content:center}
+.nl{padding:.46rem .82rem;border-radius:8px;font-size:.86rem;font-weight:500;color:var(--gray-6);transition:var(--tr)}
+.nl:hover,.nl.on{background:var(--g1);color:var(--g7)}
+.nav-cta{display:flex;align-items:center;gap:.55rem;flex-shrink:0}
+/* Mobile */
+.burger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:5px 3px}
+.burger span{width:21px;height:2px;background:var(--gray-6);border-radius:2px;transition:.25s}
+.mob-menu{display:none;position:fixed;inset:0;background:#fff;z-index:300;flex-direction:column;padding:1.5rem;gap:1rem;overflow-y:auto}
+.mob-menu.open{display:flex}
+.mob-close{align-self:flex-end;background:var(--gray-e);border:none;width:36px;height:36px;border-radius:50%;font-size:1.2rem;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.mob-logo{font-family:'DM Serif Display',serif;font-size:1.4rem;color:var(--g9);margin-top:.5rem}
+.mob-link{font-size:.97rem;font-weight:600;color:var(--gray-2);padding:.7rem 0;border-bottom:1px solid var(--gray-e)}
+
+/* ─────────────────────────────────────────────
+   HERO  (clean white top half / green split)
+───────────────────────────────────────────── */
+.hero{background:linear-gradient(168deg,var(--g9) 0%,var(--g8) 40%,var(--g7) 100%);position:relative;overflow:hidden}
+/* subtle dot grid */
+.hero::before{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px);background-size:26px 26px}
+/* white wave at bottom */
+.hero::after{content:'';position:absolute;bottom:-1px;left:0;right:0;height:70px;background:#fff;clip-path:ellipse(58% 70px at 50% 100%)}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;padding:5rem 0 6rem}
+/* Left copy */
+.hero-pill{display:inline-flex;align-items:center;gap:.45rem;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(6px);color:#fff;padding:.36rem .9rem;border-radius:50px;font-size:.76rem;font-weight:700;margin-bottom:1.3rem;letter-spacing:.04em}
+.hero-h{font-family:'DM Serif Display',serif;font-size:clamp(2.1rem,4.5vw,3.5rem);color:#fff;line-height:1.1;margin-bottom:1rem}
+.hero-h em{color:var(--gold-l);font-style:normal}
+.hero-p{color:rgba(255,255,255,.78);font-size:1rem;line-height:1.78;margin-bottom:1.85rem;max-width:460px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.75rem}
+/* Trust micro-badges */
+.trust-row{display:flex;flex-wrap:wrap;gap:.45rem}
+.trust-chip{display:inline-flex;align-items:center;gap:.35rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);color:rgba(255,255,255,.85);padding:.28rem .72rem;border-radius:50px;font-size:.71rem;font-weight:600}
+.trust-chip svg{width:11px;height:11px;fill:var(--gold-l)}
+/* Right — browser mockup */
+.hero-mock{background:#fff;border-radius:var(--r-xl);box-shadow:var(--sh-lg);overflow:hidden;max-width:355px;width:100%}
+.mock-bar{background:var(--g9);padding:.7rem 1rem;display:flex;align-items:center;gap:.55rem}
+.mock-dots{display:flex;gap:4px}
+.mock-dot{width:9px;height:9px;border-radius:50%}
+.mock-url{color:rgba(255,255,255,.55);font-size:.68rem;font-weight:600;background:rgba(255,255,255,.08);padding:.2rem .6rem;border-radius:4px;flex:1;text-align:center;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.mock-body{padding:.9rem}
+.mock-course{display:flex;align-items:center;gap:.65rem;padding:.6rem .75rem;border-radius:9px;margin-bottom:.5rem;background:var(--gray-f);border:1.5px solid var(--gray-e);transition:var(--tr)}
+.mock-course:hover{border-color:var(--g4)}
+.mc-icon{width:36px;height:36px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0}
+.mc-name{font-size:.77rem;font-weight:700;color:var(--gray-2);line-height:1.3}
+.mc-meta{font-size:.66rem;color:var(--muted);margin-top:.08rem}
+.mc-price{margin-left:auto;font-weight:800;font-size:.8rem;color:var(--g8);flex-shrink:0}
+.mc-price.free{color:#166534}
+.mock-cta{display:block;width:100%;text-align:center;padding:.65rem;background:var(--g7);color:#fff;border-radius:8px;font-weight:700;font-size:.8rem;margin-top:.75rem;transition:var(--tr)}
+.mock-cta:hover{background:var(--g6)}
+/* Float badges */
+.hero-right{position:relative;display:flex;justify-content:center;align-items:center}
+.float-badge{position:absolute;background:#fff;border-radius:12px;padding:.65rem .9rem;box-shadow:var(--sh-md);display:flex;align-items:center;gap:.55rem}
+.fb-left{left:-30px;top:20px;animation:fl 3.8s ease-in-out infinite}
+.fb-right{right:-25px;bottom:55px;animation:fl 3.8s ease-in-out 1.4s infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.fb-icon{width:32px;height:32px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:.95rem;flex-shrink:0}
+.fb-text strong{display:block;font-size:.76rem;font-weight:700;color:var(--gray-2)}
+.fb-text span{font-size:.67rem;color:var(--muted)}
+
+/* ─────────────────────────────────────────────
+   TRUST STRIP  (solid row like Caredemy)
+───────────────────────────────────────────── */
+.trust-strip{background:var(--g9);padding:0}
+.ts-inner{display:flex;flex-wrap:wrap;justify-content:center}
+.ts-item{display:flex;align-items:center;gap:.45rem;padding:.85rem 1.4rem;font-size:.78rem;font-weight:600;color:rgba(255,255,255,.75);border-right:1px solid rgba(255,255,255,.1)}
+.ts-item:last-child{border-right:none}
+.ts-item svg{width:13px;height:13px;fill:var(--gold-l);flex-shrink:0}
+
+/* ─────────────────────────────────────────────
+   HOW IT WORKS
+───────────────────────────────────────────── */
+.how{padding:5rem 0;background:#fff}
+.how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2.75rem;position:relative}
+.how-grid::before{content:'';position:absolute;top:2.5rem;left:calc(16.6%);right:calc(16.6%);height:2px;background:linear-gradient(90deg,var(--g2) 0%,var(--g4) 50%,var(--g2) 100%);z-index:0}
+.how-card{border:1.5px solid var(--gray-d);border-radius:var(--r-lg);padding:2rem 1.5rem;text-align:center;background:#fff;position:relative;z-index:1;transition:var(--tr)}
+.how-card:hover{border-color:var(--g5);box-shadow:var(--sh-md);transform:translateY(-4px)}
+.how-num{width:50px;height:50px;border-radius:50%;background:var(--g8);color:#fff;font-family:'DM Serif Display',serif;font-size:1.3rem;display:flex;align-items:center;justify-content:center;margin:0 auto 1.1rem;box-shadow:0 4px 14px rgba(20,66,37,.3)}
+.how-ico{font-size:2rem;margin-bottom:.65rem}
+.how-title{font-weight:700;font-size:.93rem;color:var(--gray-2);margin-bottom:.4rem}
+.how-desc{font-size:.82rem;color:var(--muted);line-height:1.66}
+.how-lnk{display:inline-flex;align-items:center;gap:.3rem;font-size:.8rem;font-weight:700;color:var(--g7);margin-top:.75rem}
+.how-lnk:hover{text-decoration:underline}
+.how-lnk::after{content:'→'}
+
+/* ─────────────────────────────────────────────
+   COURSES SECTION
+───────────────────────────────────────────── */
+.courses{padding:5rem 0;background:var(--gray-f)}
+.courses-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.75rem}
+.filters{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:2rem}
+.fil{padding:.42rem .95rem;border-radius:50px;font-size:.79rem;font-weight:700;cursor:pointer;border:2px solid var(--gray-d);background:#fff;color:var(--muted);transition:var(--tr)}
+.fil:hover,.fil.on{background:var(--g8);color:#fff;border-color:var(--g8)}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.2rem}
+/* Course card — Caredemy / Florence style */
+.cc{background:#fff;border:1.5px solid var(--gray-d);border-radius:var(--r-lg);overflow:hidden;display:flex;flex-direction:column;transition:var(--tr)}
+.cc:hover{border-color:var(--g5);box-shadow:var(--sh-lg);transform:translateY(-5px)}
+.cc.gone{display:none}
+.cc-thumb{position:relative;height:168px;overflow:hidden;flex-shrink:0}
+.cc-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.cc:hover .cc-thumb img{transform:scale(1.07)}
+.cc-fallback{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.3rem}
+.cc-fallback-emoji{font-size:2.5rem}
+.cc-fallback-text{font-size:.7rem;font-weight:700;color:rgba(255,255,255,.82);text-align:center;padding:0 .75rem}
+.cc-shadow{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.32) 0%,transparent 52%)}
+.cc-cat{position:absolute;top:.6rem;left:.6rem}
+.cc-price-badge{position:absolute;bottom:.6rem;right:.6rem;background:#fff;border-radius:50px;padding:.18rem .6rem;font-size:.76rem;font-weight:800;color:var(--g9);box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.cc-price-badge.fpb{background:var(--g7);color:#fff}
+.cc-body{padding:1rem;flex:1;display:flex;flex-direction:column}
+.cc-title{font-weight:700;font-size:.87rem;color:var(--gray-2);line-height:1.42;flex:1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:.5rem}
+.cc-meta{display:flex;flex-wrap:wrap;gap:.55rem;font-size:.72rem;color:var(--muted);margin-bottom:.85rem}
+.cc-enrol{display:flex;align-items:center;justify-content:center;gap:.35rem;width:100%;padding:.62rem;border-radius:8px;font-weight:700;font-size:.82rem;transition:var(--tr);border:2px solid transparent}
+.enrol-free{background:var(--g1);color:var(--g8);border-color:var(--g2)}
+.enrol-free:hover{background:var(--g7);color:#fff;border-color:var(--g7)}
+.enrol-paid{background:var(--g8);color:#fff}
+.enrol-paid:hover{background:var(--g7)}
+.courses-more{text-align:center;margin-top:2.25rem}
+.courses-more p{font-size:.77rem;color:var(--muted);margin-top:.65rem}
+
+/* ─────────────────────────────────────────────
+   PROGRAMME CATEGORIES
+───────────────────────────────────────────── */
+.cats{padding:4.5rem 0;background:#fff}
+.cats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:2.5rem}
+.cat-card{display:block;border:2px solid var(--gray-d);border-radius:var(--r-xl);padding:2rem 1.5rem;text-align:center;transition:var(--tr);background:#fff}
+.cat-card:hover{border-color:var(--g5);box-shadow:var(--sh-md);transform:translateY(-4px)}
+.cat-em{font-size:2.8rem;margin-bottom:.85rem}
+.cat-name{font-family:'DM Serif Display',serif;font-size:1.2rem;color:var(--gray-2);margin-bottom:.35rem}
+.cat-desc{font-size:.8rem;color:var(--muted);line-height:1.65;margin-bottom:.85rem}
+.cat-lnk{display:inline-flex;align-items:center;gap:.3rem;font-size:.8rem;font-weight:700;color:var(--g7)}
+.cat-lnk::after{content:'→';transition:transform .2s}
+.cat-card:hover .cat-lnk::after{transform:translateX(4px)}
+
+/* ─────────────────────────────────────────────
+   WHY FRESHMO  (dark green panel like Caredemy's feature grid)
+───────────────────────────────────────────── */
+.why{padding:5rem 0;background:var(--g9)}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;margin-top:2.75rem}
+.why-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:var(--r-lg);padding:1.75rem 1.4rem;transition:var(--tr)}
+.why-card:hover{background:rgba(255,255,255,.11);border-color:var(--g4);transform:translateY(-3px)}
+.why-ico{width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;font-size:1.4rem;margin-bottom:1rem}
+.why-title{font-weight:700;font-size:.9rem;color:#fff;margin-bottom:.38rem}
+.why-desc{font-size:.78rem;color:rgba(255,255,255,.6);line-height:1.62}
+
+/* ─────────────────────────────────────────────
+   TESTIMONIALS
+───────────────────────────────────────────── */
+.testi{padding:5rem 0;background:#fff}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2.75rem}
+.tc{background:var(--gray-f);border:1.5px solid var(--gray-e);border-radius:var(--r-xl);padding:1.75rem;position:relative;overflow:hidden}
+.tc::before{content:'\201C';font-family:'DM Serif Display',serif;font-size:5rem;position:absolute;top:.5rem;right:1.2rem;color:var(--g2);line-height:1;pointer-events:none}
+.tc-stars{color:#f59e0b;font-size:.85rem;letter-spacing:.03em;margin-bottom:.7rem}
+.tc-quote{font-size:.87rem;color:var(--gray-6);line-height:1.73;margin-bottom:1.2rem;font-style:italic;position:relative;z-index:1}
+.tc-author{display:flex;align-items:center;gap:.65rem}
+.tc-av{width:38px;height:38px;border-radius:50%;color:#fff;font-weight:800;font-size:.85rem;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.tc-name{font-weight:700;font-size:.85rem;color:var(--gray-2)}
+.tc-role{font-size:.72rem;color:var(--muted)}
+
+/* ─────────────────────────────────────────────
+   ACCREDITATION ROW  (like Caredemy's logos bar)
+───────────────────────────────────────────── */
+.accred{padding:2rem 0;background:var(--gray-f);border-top:1px solid var(--gray-e);border-bottom:1px solid var(--gray-e)}
+.accred-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1.25rem}
+.ab{display:flex;align-items:center;gap:.6rem;background:#fff;border:1.5px solid var(--gray-d);border-radius:var(--r);padding:.6rem 1.1rem;box-shadow:var(--sh)}
+.ab-icon{width:34px;height:34px;border-radius:8px;background:var(--g8);display:flex;align-items:center;justify-content:center;font-size:.9rem;flex-shrink:0}
+.ab-text strong{display:block;font-size:.77rem;font-weight:700;color:var(--gray-2)}
+.ab-text span{font-size:.67rem;color:var(--muted)}
+
+/* ─────────────────────────────────────────────
+   CTA SECTION
+───────────────────────────────────────────── */
+.cta-sec{padding:5rem 0;background:linear-gradient(150deg,var(--g9) 0%,var(--g8) 50%,var(--g7) 100%);position:relative;overflow:hidden;text-align:center}
+.cta-sec::before{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.05) 1px,transparent 1px);background-size:22px 22px}
+.cta-inner{position:relative;z-index:1}
+.cta-h{font-family:'DM Serif Display',serif;font-size:clamp(2rem,4.2vw,3rem);color:#fff;margin-bottom:.75rem}
+.cta-h em{color:var(--gold-l);font-style:normal}
+.cta-p{color:rgba(255,255,255,.75);font-size:.97rem;line-height:1.78;margin-bottom:2rem;max-width:500px;margin-left:auto;margin-right:auto}
+.cta-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem}
+.cta-reassure{display:flex;flex-wrap:wrap;justify-content:center;gap:1.5rem;margin-top:1.6rem}
+.cta-re{display:flex;align-items:center;gap:.38rem;font-size:.76rem;color:rgba(255,255,255,.62);font-weight:600}
+.cta-re svg{width:13px;height:13px;fill:var(--gold-l)}
+
+/* ─────────────────────────────────────────────
+   FOOTER
+───────────────────────────────────────────── */
+footer{background:#111820;color:rgba(255,255,255,.6);padding:3.5rem 0 0}
+.foot-grid{display:grid;grid-template-columns:2.2fr 1fr 1fr 1.3fr;gap:3rem;padding-bottom:3rem;border-bottom:1px solid rgba(255,255,255,.07)}
+.foot-brand-row{display:flex;align-items:center;gap:.6rem;margin-bottom:.9rem}
+.foot-brand-img{width:32px;height:32px;border-radius:8px;border:1.5px solid rgba(255,255,255,.15)}
+.foot-brand-name{font-family:'DM Serif Display',serif;font-size:1.1rem;color:#fff}
+.foot-desc{font-size:.8rem;line-height:1.72;max-width:270px;margin-bottom:1.4rem}
+.foot-socials{display:flex;gap:.45rem}
+.foot-soc{width:33px;height:33px;border-radius:50%;background:rgba(255,255,255,.07);display:flex;align-items:center;justify-content:center;font-size:.77rem;font-weight:700;transition:var(--tr)}
+.foot-soc:hover{background:var(--g7)}
+.foot-col-h{font-weight:700;font-size:.76rem;color:#fff;text-transform:uppercase;letter-spacing:.1em;margin-bottom:1rem}
+.foot-links{display:flex;flex-direction:column;gap:.58rem}
+.foot-links a{font-size:.8rem;transition:var(--tr)}
+.foot-links a:hover{color:var(--gold-l)}
+.foot-contact-row{display:flex;gap:.5rem;margin-bottom:.55rem;font-size:.8rem;align-items:flex-start}
+.foot-ci{width:14px;height:14px;flex-shrink:0;margin-top:2px;opacity:.45;fill:currentColor}
+.foot-bottom{padding:1.2rem 0;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.7rem;font-size:.75rem}
+.foot-bottom-links{display:flex;gap:1.2rem}
+.foot-bottom-links a:hover{color:var(--gold-l)}
+.cpd-pill{display:inline-flex;align-items:center;gap:.4rem;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);padding:.28rem .75rem;border-radius:50px;font-size:.7rem;font-weight:600}
+
+/* ─────────────────────────────────────────────
+   RESPONSIVE
+───────────────────────────────────────────── */
+@media(max-width:1023px){
+  .hero-inner{grid-template-columns:1fr;text-align:center;padding:4rem 0 5rem}
+  .hero-p{margin-left:auto;margin-right:auto}
+  .hero-ctas,.trust-row{justify-content:center}
+  .hero-right{display:none}
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:767px){
+  .nav-links,.nav-cta .btn-outline-green{display:none}
+  .burger{display:flex}
+  .how-grid{grid-template-columns:1fr;gap:1rem}
+  .how-grid::before{display:none}
+  .cats-grid{grid-template-columns:1fr}
+  .testi-grid{grid-template-columns:1fr}
+  .ts-item{border-right:none;border-bottom:1px solid rgba(255,255,255,.08);width:100%}
+}
+@media(max-width:479px){
+  .why-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .accred-inner{flex-direction:column;align-items:stretch;padding:0 1rem}
+}
+</style>
+</head>
+<body>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="ann">
+  <span class="ann-dot"></span>
+  <span>🎉 New courses added &nbsp;·&nbsp; <strong>Many 100% FREE</strong> with instant certificate download</span>
+  <a href="https://freshmo.pythonanywhere.com/courses/">Browse all 21 courses →</a>
+</div>
+
+<!-- NAVBAR -->
+<header>
+  <div class="wrap">
+    <nav class="nav">
+      <a href="#" class="logo">
+        <img src="images/logo.jpeg" alt="Freshmo Academy" class="logo-img" onerror="this.style.display='none'">
+        <div class="logo-text">
+          <div class="logo-name">Freshmo Academy</div>
+          <div class="logo-sub">Agribusiness &amp; Innovation</div>
+        </div>
+      </a>
+
+      <div class="nav-links">
+        <a href="#courses"      class="nl">Courses</a>
+        <a href="#programmes"   class="nl">Programmes</a>
+        <a href="#how-it-works" class="nl">How It Works</a>
+        <a href="#why-freshmo"  class="nl">Why Us</a>
+        <a href="https://freshmo.pythonanywhere.com/dashboard/contact/" class="nl">Contact</a>
+        <a href="academy.html" class="nl">Academy</a>
+      </div>
+
+      <div class="nav-cta">
+        <a href="https://freshmo.pythonanywhere.com/accounts/login/"                        class="btn btn-sm btn-outline-green">Sign In</a>
+        <a href="https://freshmo.pythonanywhere.com/dashboard/accounts/signup/student/"     class="btn btn-sm btn-green">Get Started Free</a>
+      </div>
+
+      <div class="burger" onclick="openMenu()" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mob-menu" id="mobMenu">
+  <button class="mob-close" onclick="closeMenu()">✕</button>
+  <div class="mob-logo">Freshmo Academy</div>
+  <a href="#courses"      class="mob-link" onclick="closeMenu()">Courses</a>
+  <a href="#programmes"   class="mob-link" onclick="closeMenu()">Programmes</a>
+  <a href="#how-it-works" class="mob-link" onclick="closeMenu()">How It Works</a>
+  <a href="#why-freshmo"  class="mob-link" onclick="closeMenu()">Why Us</a>
+  <a href="https://freshmo.pythonanywhere.com/dashboard/contact/" class="mob-link" onclick="closeMenu()">Contact</a>
+  <a href="https://freshmo.pythonanywhere.com/accounts/login/" class="mob-link" onclick="closeMenu()">Sign In</a>
+  <a href="https://freshmo.pythonanywhere.com/dashboard/accounts/signup/student/" onclick="closeMenu()"
+     style="background:var(--g8);color:#fff;border-radius:10px;text-align:center;padding:.9rem;font-weight:700;margin-top:.5rem">
+    Create Free Account →
+  </a>
+</div>
+
+<!-- ══════════════════════════════════════════
+     HERO
+══════════════════════════════════════════ -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-inner">
+
+      <!-- Copy -->
+      <div>
+        <div class="hero-pill">
+          <svg viewBox="0 0 12 12" style="width:10px;height:10px;fill:var(--gold-l)"><circle cx="6" cy="6" r="6"/></svg>
+          AHRO Accredited &nbsp;·&nbsp; CPD Approved &nbsp;·&nbsp; 100% Online
+        </div>
+
+        <h1 class="hero-h">
+          Professional Courses.<br>
+          <em>Instant Access.</em><br>
+          Same-Day Certificates.
+        </h1>
+
+        <p class="hero-p">
+          Practical eLearning in agribusiness, healthcare and life skills — built for learners across Africa and the UK. Browse, pay, and start learning in under 5 minutes. No waiting. No paperwork.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#courses" class="btn btn-xl btn-orange">Browse All Courses</a>
+          <a href="https://freshmo.pythonanywhere.com/dashboard/accounts/signup/student/" class="btn btn-xl btn-outline-white">Create Free Account</a>
+        </div>
+
+        <div class="trust-row">
+          <span class="trust-chip"><svg viewBox="0 0 16 16"><path d="M8 1l1.9 3.9L14 6.2l-3 2.9.7 4.1L8 11l-3.7 2.2.7-4.1-3-2.9 4.1-.3z"/></svg>Instant Enrolment</span>
+          <span class="trust-chip"><svg viewBox="0 0 16 16"><path d="M8 1l1.9 3.9L14 6.2l-3 2.9.7 4.1L8 11l-3.7 2.2.7-4.1-3-2.9 4.1-.3z"/></svg>Certificate Included</span>
+          <span class="trust-chip"><svg viewBox="0 0 16 16"><path d="M8 1l1.9 3.9L14 6.2l-3 2.9.7 4.1L8 11l-3.7 2.2.7-4.1-3-2.9 4.1-.3z"/></svg>PayPal &amp; Cards Accepted</span>
+          <span class="trust-chip"><svg viewBox="0 0 16 16"><path d="M8 1l1.9 3.9L14 6.2l-3 2.9.7 4.1L8 11l-3.7 2.2.7-4.1-3-2.9 4.1-.3z"/></svg>Many Free Courses</span>
+        </div>
+      </div>
+
+      <!-- Browser mockup -->
+      <div class="hero-right">
+        <div class="float-badge fb-left">
+          <div class="fb-icon" style="background:#dcfce7">🌱</div>
+          <div class="fb-text"><strong>1,500+ Learners</strong><span>Africa &amp; United Kingdom</span></div>
+        </div>
+
+        <div class="hero-mock">
+          <div class="mock-bar">
+            <div class="mock-dots">
+              <div class="mock-dot" style="background:#ef4444"></div>
+              <div class="mock-dot" style="background:#f59e0b"></div>
+              <div class="mock-dot" style="background:#22c55e"></div>
+            </div>
+            <div class="mock-url">freshmo.pythonanywhere.com/courses</div>
+          </div>
+          <div class="mock-body">
+            <a href="https://freshmo.pythonanywhere.com/courses/course/chilli-farming-certificate-course/" class="mock-course">
+              <div class="mc-icon" style="background:#fef3c7">🌶️</div>
+              <div><div class="mc-name">Chilli Farming Certificate</div><div class="mc-meta">8 modules · Certificate</div></div>
+              <div class="mc-price">$60</div>
+            </a>
+            <a href="https://freshmo.pythonanywhere.com/courses/course/international-health-care/" class="mock-course">
+              <div class="mc-icon" style="background:#dbeafe">🏥</div>
+              <div><div class="mc-name">International Health Care</div><div class="mc-meta">2 modules · Certificate</div></div>
+              <div class="mc-price">$20</div>
+            </a>
+            <a href="https://freshmo.pythonanywhere.com/courses/course/introduction-to-handmade-soapmaking/" class="mock-course">
+              <div class="mc-icon" style="background:#ede9fe">🧼</div>
+              <div><div class="mc-name">Handmade Soapmaking</div><div class="mc-meta">3 modules · Certificate</div></div>
+              <div class="mc-price free">FREE</div>
+            </a>
+            <a href="https://freshmo.pythonanywhere.com/dashboard/accounts/signup/student/" class="mock-cta">
+              Create Account &amp; Start Learning →
+            </a>
+          </div>
+        </div>
+
+        <div class="float-badge fb-right">
+          <div class="fb-icon" style="background:#fef3c7">🏆</div>
+          <div class="fb-text"><strong>Certificate Issued Instantly</strong><span>Download on completion</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<div class="trust-strip">
+  <div class="wrap">
+    <div class="ts-inner">
+      <div class="ts-item"><svg viewBox="0 0 16 16"><path d="M8 1l1.9 3.9L14 6.2l-3 2.9.7 4.1L8 11l-3.7 2.2.7-4.1-3-2.9 4.1-.3z"/></svg>AHRO Accredited</div>
+      <div class="ts-item"><svg viewBox="0 0 16 16"><path d="M8 1l1.9 3.9L14 6.2l-3 2.9.7 4.1L8 11l-3.7 2.2.7-4.1-3-2.9 4.1-.3z"/></svg>CPD Standards Office Approved</div>
+      <div class="ts-item"><svg viewBox="0 0 16 16"><path d="M8 1l1.9 3.9L14 6.2l-3 2.9.7 4.1L8 11l-3.7 2.2.7-4.1-3-2.9 4.1-.3z"/></svg>Instant Certificate Download</div>
+      <div class="ts-item"><svg viewBox="0 0 16 16"><path d="M8 1l1.9 3.9L14 6.2l-3 2.9.7 4.1L8 11l-3.7 2.2.7-4.1-3-2.9 4.1-.3z"/></svg>PayPal &amp; Major Cards Accepted</div>
+      <div class="ts-item"><svg viewBox="0 0 16 16"><path d="M8 1l1.9 3.9L14 6.2l-3 2.9.7 4.1L8 11l-3.7 2.2.7-4.1-3-2.9 4.1-.3z"/></svg>Self-Paced · Learn Anywhere</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     HOW IT WORKS
+══════════════════════════════════════════ -->
+<section class="how" id="how-it-works">
+  <div class="wrap">
+    <div style="text-align:center">
+      <p class="eyebrow">Simple 3-Step Process</p>
+      <h2 class="sec-h">Start learning in <em>under 5 minutes</em></h2>
+      <p class="sec-p" style="max-width:500px;margin:0 auto">No application forms. No manual approvals. Browse, enrol and begin — just like Caredemy, Care Skills Academy and Florence Academy.</p>
+    </div>
+    <div class="how-grid">
+      <div class="how-card">
+        <div class="how-num">1</div>
+        <div class="how-ico">🔍</div>
+        <div class="how-title">Browse &amp; Choose</div>
+        <div class="how-desc">Explore 21 CPD-accredited courses in agribusiness, healthcare and life skills. No login needed to browse.</div>
+        <a href="#courses" class="how-lnk">See all courses</a>
+      </div>
+      <div class="how-card">
+        <div class="how-num">2</div>
+        <div class="how-ico">📝</div>
+        <div class="how-title">Create Account &amp; Enrol</div>
+        <div class="how-desc">Sign up in 2 minutes. Free courses enrol instantly. Paid courses checkout securely via PayPal or card — global payments accepted.</div>
+        <a href="https://freshmo.pythonanywhere.com/dashboard/accounts/signup/student/" class="how-lnk">Create account</a>
+      </div>
+      <div class="how-card">
+        <div class="how-num">3</div>
+        <div class="how-ico">🎓</div>
+        <div class="how-title">Learn &amp; Get Certified</div>
+        <div class="how-desc">Complete at your own pace. Download your CPD certificate the same day you finish — 24/7 on any device.</div>
+        <a href="https://freshmo.pythonanywhere.com/courses/" class="how-lnk">View all courses</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     COURSES
+══════════════════════════════════════════ -->
+<section class="courses" id="courses">
+  <div class="wrap">
+    <div class="courses-head">
+      <div>
+        <p class="eyebrow">All Programmes</p>
+        <h2 class="sec-h">21 Courses. <em>Instant Access.</em></h2>
+      </div>
+      <a href="https://freshmo.pythonanywhere.com/courses/" class="btn btn-sm btn-outline-green">View All on Platform →</a>
+    </div>
+
+    <div class="filters">
+      <button class="fil on" onclick="doFilter('all',this)">All Courses</button>
+      <button class="fil" onclick="doFilter('health',this)">🏥 Health &amp; Care</button>
+      <button class="fil" onclick="doFilter('agri',this)">🌾 Agriculture</button>
+      <button class="fil" onclick="doFilter('skills',this)">✨ Life Skills</button>
+      <button class="fil" onclick="doFilter('free',this)">🆓 Free Courses</button>
+      <button class="fil" onclick="doFilter('paid',this)">💳 Paid Courses</button>
+    </div>
+
+    <div class="cgrid" id="cgrid">
+
+      <!-- ── HEALTH ── -->
+      <div class="cc" data-cat="health" data-price="paid">
+        <div class="cc-thumb" style="background:linear-gradient(135deg,#064e3b,#065f46)">
+          <img src="images/inter.jpg" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'cc-fallback\' style=\'background:linear-gradient(135deg,#064e3b,#065f46)\'><div class=\'cc-fallback-emoji\'>🏥</div></div>'">
+          <div class="cc-shadow"></div>
+          <span class="cc-cat tag tag-health">Health</span>
+          <span class="cc-price-badge">$20</span>
+        </div>
+        <div class="cc-body">
+          <div class="cc-title">International Health Care Assistant / Caregiver Training</div>
+          <div class="cc-meta"><span>📚 2 modules</span><span>🏆 Certificate</span><span>⏱ Self-paced</span></div>
+          <a href="https://freshmo.pythonanywhere.com/courses/course/international-health-care/" class="cc-enrol enrol-paid">Get This Course — $20 →</a>
+        </div>
+      </div>
+
+      <div class="cc" data-cat="health" data-price="free">
+        <div class="cc-thumb" style="background:linear-gradient(135deg,#166534,#15803d)">
+          <img src="images/food hygiene.jpg" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'cc-fallback\' style=\'background:linear-gradient(135deg,#166534,#15803d)\'><div class=\'cc-fallback-emoji\'>🥗</div></div>'">
+          <div class="cc-shadow"></div>
+          <span class="cc-cat tag tag-health">Health</span>
+          <span class="cc-price-badge fpb">FREE</span>
+        </div>
+        <div class="cc-body">
+          <div class="cc-title">Basic Food Hygiene Course</div>
+          <div class="cc-meta"><span>📚 2 modules</span><span>🏆 Certificate</span></div>
+          <a href="https://freshmo.pythonanywhere.com/courses/course/basic-food-hygiene-course/" class="cc-enrol enrol-free">Enrol Free — Instant Access →</a>
+        </div>
+      </div>
+
+     
+
+      <!-- ── AGRICULTURE ── -->
+      <div class="cc" data-cat="agri" data-price="paid">
+        <div class="cc-thumb" style="background:linear-gradient(135deg,#78350f,#92400e)">
+          <img src="images/chill.png.jpeg" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'cc-fallback\' style=\'background:linear-gradient(135deg,#78350f,#92400e)\'><div class=\'cc-fallback-emoji\'>🌶️</div></div>'">
+          <div class="cc-shadow"></div>
+          <span class="cc-cat tag tag-agri">Agriculture</span>
+          <span class="cc-price-badge">$60</span>
+        </div>
+        <div class="cc-body">
+          <div class="cc-title">Chilli Farming Certificate Course</div>
+          <div class="cc-meta"><span>📚 8 modules</span><span>🏆 Certificate</span></div>
+          <a href="https://freshmo.pythonanywhere.com/courses/course/chilli-farming-certificate-course/" class="cc-enrol enrol-paid">Get This Course — $60 →</a>
+        </div>
+      </div>
+
+      <!-- ── LIFE SKILLS ── -->
+      <div class="cc" data-cat="skills" data-price="paid">
+        <div class="cc-thumb" style="background:linear-gradient(135deg,#3b0764,#5b21b6)">
+          <img src="images/floor.jpg" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'cc-fallback\' style=\'background:linear-gradient(135deg,#3b0764,#5b21b6)\'><div class=\'cc-fallback-emoji\'>🧹</div></div>'">
+          <div class="cc-shadow"></div>
+          <span class="cc-cat tag tag-skills">Life Skills</span>
+          <span class="cc-price-badge">$40</span>
+        </div>
+        <div class="cc-body">
+          <div class="cc-title">Homemade Cobra / Floor Polish Production Course</div>
+          <div class="cc-meta"><span>📚 4 modules</span><span>🏆 Certificate</span></div>
+          <a href="https://freshmo.pythonanywhere.com/courses/course/freshmo-academy/" class="cc-enrol enrol-paid">Get This Course — $40 →</a>
+        </div>
+      </div>
+
+      <div class="cc" data-cat="skills" data-price="free">
+        <div class="cc-thumb" style="background:linear-gradient(135deg,#1e3a5f,#1d4ed8)">
+          <img src="images/soap.jpg" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'cc-fallback\' style=\'background:linear-gradient(135deg,#1e3a5f,#1d4ed8)\'><div class=\'cc-fallback-emoji\'>🧼</div></div>'">
+          <div class="cc-shadow"></div>
+          <span class="cc-cat tag tag-skills">Life Skills</span>
+          <span class="cc-price-badge fpb">FREE</span>
+        </div>
+        <div class="cc-body">
+          <div class="cc-title">Introduction to Handmade Soapmaking</div>
+          <div class="cc-meta"><span>📚 3 modules</span><span>🏆 Certificate</span></div>
+          <a href="https://freshmo.pythonanywhere.com/courses/course/introduction-to-handmade-soapmaking/" class="cc-enrol enrol-free">Enrol Free — Instant Access →</a>
+        </div>
+      </div>
+
+      <div class="cc" data-cat="skills" data-price="paid">
+        <div class="cc-thumb" style="background:linear-gradient(135deg,#4a1d96,#6d28d9)">
+          <img src="images/transparent.jpg" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'cc-fallback\' style=\'background:linear-gradient(135deg,#4a1d96,#6d28d9)\'><div class=\'cc-fallback-emoji\'>🧴</div></div>'">
+          <div class="cc-shadow"></div>
+          <span class="cc-cat tag tag-skills">Life Skills</span>
+          <span class="cc-price-badge">$20</span>
+        </div>
+        <div class="cc-body">
+          <div class="cc-title">Handmade Antibacterial Multipurpose Liquid Soap 5L (Zimbabwe)</div>
+          <div class="cc-meta"><span>📚 1 module</span><span>🏆 Certificate</span></div>
+          <a href="https://freshmo.pythonanywhere.com/courses/course/handmade-transparent-antibacterial-multipurpose-liquid-soap-5l-production-zimbabwe-edition/" class="cc-enrol enrol-paid">Get This Course — $20 →</a>
+        </div>
+      </div>
+<div class="cc" data-cat="skills" data-price="free">
+        <div class="cc-thumb" style="background:linear-gradient(135deg,#134e4a,#0f766e)">
+          <img src="images/candles.jpg" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'cc-fallback\' style=\'background:linear-gradient(135deg,#134e4a,#0f766e)\'><div class=\'cc-fallback-emoji\'>✨</div></div>'">
+          <div class="cc-shadow"></div>
+          <span class="cc-cat tag tag-skills">Life Skills</span>
+          <span class="cc-price-badge fpb">FREE</span>
+        </div>
+        <div class="cc-body">
+          <div class="cc-title">PROFESSIONAL HOMEMADE CANDLES</div>
+          <div class="cc-meta"><span>📚 3 module</span><span>🏆 Certificate</span></div>
+          <a href="https://freshmo.pythonanywhere.com/courses/course/homemade-candles/" class="cc-enrol enrol-free">Enrol Free — Instant Access →</a>
+        </div>
+      </div>
+     
+
+      <div class="cc" data-cat="skills" data-price="free">
+        <div class="cc-thumb" style="background:linear-gradient(135deg,#134e4a,#0f766e)">
+          <img src="images/laundry.jpg" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'cc-fallback\' style=\'background:linear-gradient(135deg,#134e4a,#0f766e)\'><div class=\'cc-fallback-emoji\'>✨</div></div>'">
+          <div class="cc-shadow"></div>
+          <span class="cc-cat tag tag-skills">Life Skills</span>
+          <span class="cc-price-badge fpb">FREE</span>
+        </div>
+        <div class="cc-body">
+          <div class="cc-title">DIY Sustainable Laundry Powder</div>
+          <div class="cc-meta"><span>📚 1 module</span><span>🏆 Certificate</span></div>
+          <a href="https://freshmo.pythonanywhere.com/courses/course/do-it-yourself-sustainable-laundry-powder/" class="cc-enrol enrol-free">Enrol Free — Instant Access →</a>
+        </div>
+      </div>
+
+      <div class="cc" data-cat="skills" data-price="free">
+        <div class="cc-thumb" style="background:linear-gradient(135deg,#831843,#9d174d)">
+          <img src="images/skincare.jpg" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'cc-fallback\' style=\'background:linear-gradient(135deg,#831843,#9d174d)\'><div class=\'cc-fallback-emoji\'>💆</div></div>'">
+          <div class="cc-shadow"></div>
+          <span class="cc-cat tag tag-skills">Life Skills</span>
+          <span class="cc-price-badge fpb">FREE</span>
+        </div>
+        <div class="cc-body">
+          <div class="cc-title">Introduction to Natural Skincare Products Formulation</div>
+          <div class="cc-meta"><span>📚 3 modules</span><span>🏆 Certificate</span></div>
+          <a href="https://freshmo.pythonanywhere.com/courses/course/introduction-to-natural-skincare-products-formulation/" class="cc-enrol enrol-free">Enrol Free — Instant Access →</a>
+        </div>
+      </div>
+
+      <div class="cc" data-cat="skills" data-price="free">
+        <div class="cc-thumb" style="background:linear-gradient(135deg,#7c2d12,#9a3412)">
+          <img src="images/perfum.jpg" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'cc-fallback\' style=\'background:linear-gradient(135deg,#7c2d12,#9a3412)\'><div class=\'cc-fallback-emoji\'>🌹</div></div>'">
+          <div class="cc-shadow"></div>
+          <span class="cc-cat tag tag-skills">Life Skills</span>
+          <span class="cc-price-badge fpb">FREE</span>
+        </div>
+        <div class="cc-body">
+          <div class="cc-title">Handmade Perfume Oil Online Course</div>
+          <div class="cc-meta"><span>📚 3 modules</span><span>🏆 Certificate</span></div>
+          <a href="https://freshmo.pythonanywhere.com/courses/course/handmade-perfume-oil-online-course/" class="cc-enrol enrol-free">Enrol Free — Instant Access →</a>
+        </div>
+      </div>
+
+      <div class="cc" data-cat="skills" data-price="free">
+        <div class="cc-thumb" style="background:linear-gradient(135deg,#6b21a8,#7e22ce)">
+          <img src="images/rose.jpg" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'cc-fallback\' style=\'background:linear-gradient(135deg,#6b21a8,#7e22ce)\'><div class=\'cc-fallback-emoji\'>🥀</div></div>'">
+          <div class="cc-shadow"></div>
+          <span class="cc-cat tag tag-skills">Life Skills</span>
+          <span class="cc-price-badge fpb">FREE</span>
+        </div>
+        <div class="cc-body">
+          <div class="cc-title">Rose Oil Perfume Making Course</div>
+          <div class="cc-meta"><span>📚 1 module</span><span>🏆 Certificate</span></div>
+          <a href="https://freshmo.pythonanywhere.com/courses/course/rose-oil-perfume-making-course/" class="cc-enrol enrol-free">Enrol Free — Instant Access →</a>
+        </div>
+      </div>
+
+      <div class="cc" data-cat="skills" data-price="free">
+        <div class="cc-thumb" style="background:linear-gradient(135deg,#3f6212,#4d7c0f)">
+          <img src="images/natural.jpg" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'cc-fallback\' style=\'background:linear-gradient(135deg,#3f6212,#4d7c0f)\'><div class=\'cc-fallback-emoji\'>🌿</div></div>'">
+          <div class="cc-shadow"></div>
+          <span class="cc-cat tag tag-skills">Life Skills</span>
+          <span class="cc-price-badge fpb">FREE</span>
+        </div>
+        <div class="cc-body">
+          <div class="cc-title">Handmade Natural Deodorant</div>
+          <div class="cc-meta"><span>📚 3 modules</span><span>🏆 Certificate</span></div>
+          <a href="https://freshmo.pythonanywhere.com/courses/course/handmade-natural-deodorant/" class="cc-enrol enrol-free">Enrol Free — Instant Access →</a>
+        </div>
+      </div>
+
+      <div class="cc" data-cat="skills" data-price="free">
+        <div class="cc-thumb" style="background:linear-gradient(135deg,#0e4429,#166534)">
+          <img src="images/bubble.webp" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'cc-fallback\' style=\'background:linear-gradient(135deg,#0e4429,#166534)\'><div class=\'cc-fallback-emoji\'>🛁</div></div>'">
+          <div class="cc-shadow"></div>
+          <span class="cc-cat tag tag-skills">Life Skills</span>
+          <span class="cc-price-badge fpb">FREE</span>
+        </div>
+        <div class="cc-body">
+          <div class="cc-title">Handmade Bubble Bath – High Suds Budget Method</div>
+          <div class="cc-meta"><span>📚 1 module</span><span>🏆 Certificate</span></div>
+          <a href="https://freshmo.pythonanywhere.com/courses/course/handmade-bubble-bath-high-suds-budget-method/" class="cc-enrol enrol-free">Enrol Free — Instant Access →</a>
+        </div>
+      </div>
+
+      <div class="cc" data-cat="skills" data-price="free">
+        <div class="cc-thumb" style="background:linear-gradient(135deg,#78350f,#a16207)">
+          <img src="images/mango.jpg" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'cc-fallback\' style=\'background:linear-gradient(135deg,#78350f,#a16207)\'><div class=\'cc-fallback-emoji\'>🥭</div></div>'">
+          <div class="cc-shadow"></div>
+          <span class="cc-cat tag tag-skills">Life Skills</span>
+          <span class="cc-price-badge fpb">FREE</span>
+        </div>
+        <div class="cc-body">
+          <div class="cc-title">Homemade Mango Jam</div>
+          <div class="cc-meta"><span>📚 1 module</span><span>🏆 Certificate</span></div>
+          <a href="https://freshmo.pythonanywhere.com/courses/course/homemade-mango-jam/" class="cc-enrol enrol-free">Enrol Free — Instant Access →</a>
+        </div>
+      </div>
+
+      <div class="cc" data-cat="skills" data-price="free">
+        <div class="cc-thumb" style="background:linear-gradient(135deg,#c2410c,#ea580c)">
+          <img src="images/marma.jpg" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'cc-fallback\' style=\'background:linear-gradient(135deg,#c2410c,#ea580c)\'><div class=\'cc-fallback-emoji\'>🍊</div></div>'">
+          <div class="cc-shadow"></div>
+          <span class="cc-cat tag tag-skills">Life Skills</span>
+          <span class="cc-price-badge fpb">FREE</span>
+        </div>
+        <div class="cc-body">
+          <div class="cc-title">Homemade Marmalade Jam (Oranges)</div>
+          <div class="cc-meta"><span>📚 1 module</span><span>🏆 Certificate</span></div>
+          <a href="https://freshmo.pythonanywhere.com/courses/course/homemade-marmalade-jam-oranges/" class="cc-enrol enrol-free">Enrol Free — Instant Access →</a>
+        </div>
+      </div>
+
+      <div class="cc" data-cat="skills" data-price="free">
+        <div class="cc-thumb" style="background:linear-gradient(135deg,#d97706,#f59e0b)">
+          <img src="images/mayo.jpg" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'cc-fallback\' style=\'background:linear-gradient(135deg,#d97706,#f59e0b)\'><div class=\'cc-fallback-emoji\'>🥫</div></div>'">
+          <div class="cc-shadow"></div>
+          <span class="cc-cat tag tag-skills">Life Skills</span>
+          <span class="cc-price-badge fpb">FREE</span>
+        </div>
+        <div class="cc-body">
+          <div class="cc-title">Homemade Mayonnaise – Zimbabwe Practical Course</div>
+          <div class="cc-meta"><span>📚 1 module</span><span>🏆 Certificate</span></div>
+          <a href="https://freshmo.pythonanywhere.com/courses/course/homemade-mayonnaise-zimbabwe-practical-course/" class="cc-enrol enrol-free">Enrol Free — Instant Access →</a>
+        </div>
+      </div>
+
+      <div class="cc" data-cat="skills" data-price="paid">
+        <div class="cc-thumb" style="background:linear-gradient(135deg,#7f1d1d,#991b1b)">
+          <img src="images/chicken.webp" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'cc-fallback\' style=\'background:linear-gradient(135deg,#7f1d1d,#991b1b)\'><div class=\'cc-fallback-emoji\'>🥪</div></div>'">
+          <div class="cc-shadow"></div>
+          <span class="cc-cat tag tag-skills">Life Skills</span>
+          <span class="cc-price-badge">$10</span>
+        </div>
+        <div class="cc-body">
+          <div class="cc-title">Homemade Chicken Sandwich Meat Slices (No Preservatives)</div>
+          <div class="cc-meta"><span>📚 1 module</span><span>🏆 Certificate</span></div>
+          <a href="https://freshmo.pythonanywhere.com/courses/course/homemade-chicken-sandwich-meat-slices-no-preservatives/" class="cc-enrol enrol-paid">Get This Course — $10 →</a>
+        </div>
+      </div>
+
+      <div class="cc" data-cat="skills" data-price="paid">
+        <div class="cc-thumb" style="background:linear-gradient(135deg,#5c1010,#7c2020)">
+          <img src="images/beef.jpg" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'cc-fallback\' style=\'background:linear-gradient(135deg,#5c1010,#7c2020)\'><div class=\'cc-fallback-emoji\'>🥩</div></div>'">
+          <div class="cc-shadow"></div>
+          <span class="cc-cat tag tag-skills">Life Skills</span>
+          <span class="cc-price-badge">$20</span>
+        </div>
+        <div class="cc-body">
+          <div class="cc-title">Homemade Beef Sandwich Slices / Polony (No Preservatives)</div>
+          <div class="cc-meta"><span>📚 1 module</span><span>🏆 Certificate</span></div>
+          <a href="https://freshmo.pythonanywhere.com/courses/course/homemade-beef-sandwich-slices-polony-no-preservatives/" class="cc-enrol enrol-paid">Get This Course — $20 →</a>
+        </div>
+      </div>
+
+      <div class="cc" data-cat="skills" data-price="paid">
+        <div class="cc-thumb" style="background:linear-gradient(135deg,#1e1b4b,#312e81)">
+          <img src="images/gummies.webp" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'cc-fallback\' style=\'background:linear-gradient(135deg,#1e1b4b,#312e81)\'><div class=\'cc-fallback-emoji\'>🍬</div></div>'">
+          <div class="cc-shadow"></div>
+          <span class="cc-cat tag tag-skills">Life Skills</span>
+          <span class="cc-price-badge">$10</span>
+        </div>
+        <div class="cc-body">
+          <div class="cc-title">Homemade Gummies – Zimbabwean Version</div>
+          <div class="cc-meta"><span>📚 3 modules</span><span>🏆 Certificate</span></div>
+          <a href="https://freshmo.pythonanywhere.com/courses/course/home-made-gummies-zimbabwean-version/" class="cc-enrol enrol-paid">Get This Course — $10 →</a>
+        </div>
+      </div>
+
+      <div class="cc" data-cat="skills" data-price="free">
+        <div class="cc-thumb" style="background:linear-gradient(135deg,#164e63,#0e7490)">
+          <img src="images/team.jpg" alt="" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'cc-fallback\' style=\'background:linear-gradient(135deg,#164e63,#0e7490)\'><div class=\'cc-fallback-emoji\'>👥</div></div>'">
+          <div class="cc-shadow"></div>
+          <span class="cc-cat tag tag-skills">Life Skills</span>
+          <span class="cc-price-badge fpb">FREE</span>
+        </div>
+        <div class="cc-body">
+          <div class="cc-title">Principles of Team Leading</div>
+          <div class="cc-meta"><span>📚 1 module</span><span>🏆 Certificate</span></div>
+          <a href="https://freshmo.pythonanywhere.com/courses/course/principles-of-team-leading/" class="cc-enrol enrol-free">Enrol Free — Instant Access →</a>
+        </div>
+      </div>
+
+    </div><!-- /cgrid -->
+
+    <div class="courses-more">
+      <a href="https://freshmo.pythonanywhere.com/courses/" class="btn btn-lg btn-green">View &amp; Enrol on All 21 Courses on the Platform →</a>
+      <p>Clicking any course card above takes you directly to Freshmo Academy's learning platform</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     PROGRAMME CATEGORIES
+══════════════════════════════════════════ -->
+<section class="cats" id="programmes">
+  <div class="wrap">
+    <div style="text-align:center">
+      <p class="eyebrow">Browse by Programme Area</p>
+      <h2 class="sec-h">Find your <em>perfect course</em></h2>
+    </div>
+    <div class="cats-grid">
+      <a href="https://freshmo.pythonanywhere.com/courses/category/agriculture/" class="cat-card">
+        <div class="cat-em">🌾</div>
+        <div class="cat-name">Agriculture &amp; Agribusiness</div>
+        <div class="cat-desc">Certificate courses in farming, crop science, chilli cultivation, soil science and agribusiness economics. Practical and nationally recognised.</div>
+        <span class="cat-lnk">Browse Agriculture Courses</span>
+      </a>
+      <a href="https://freshmo.pythonanywhere.com/courses/category/health/" class="cat-card">
+        <div class="cat-em">🏥</div>
+        <div class="cat-name">Health &amp; Social Care</div>
+        <div class="cat-desc">Internationally recognised healthcare training aligned with UK care frameworks. Ideal for caregivers, health assistants and care home staff.</div>
+        <span class="cat-lnk">Browse Health Courses</span>
+      </a>
+      <a href="https://freshmo.pythonanywhere.com/courses/category/lifeskills/" class="cat-card">
+        <div class="cat-em">✨</div>
+        <div class="cat-name">Life Skills &amp; Enterprise</div>
+        <div class="cat-desc">Build income-generating skills — soapmaking, perfumes, food production, skincare formulation, cleaning products and leadership.</div>
+        <span class="cat-lnk">Browse Life Skills Courses</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     WHY FRESHMO
+══════════════════════════════════════════ -->
+<section class="why" id="why-freshmo">
+  <div class="wrap">
+    <div style="text-align:center">
+      <p class="eyebrow" style="color:var(--g4)">Why Choose Freshmo Academy</p>
+      <h2 class="sec-h" style="color:#fff">Everything included. <em style="color:var(--gold-l)">Nothing hidden.</em></h2>
+      <p class="sec-p" style="color:rgba(255,255,255,.62);max-width:500px;margin:0 auto">Modelled on the best UK eLearning platforms — Caredemy, Care Skills Academy and Florence Academy — bringing that professional standard to Africa.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card"><div class="why-ico">⚡</div><div class="why-title">Instant Enrolment</div><div class="why-desc">Click, pay or enrol free, and begin learning within seconds. No waiting lists. No admin approval.</div></div>
+      <div class="why-card"><div class="why-ico">🏆</div><div class="why-title">Same-Day Certificates</div><div class="why-desc">Download your CPD-accredited certificate the moment you complete — any time, any device.</div></div>
+      <div class="why-card"><div class="why-ico">🌍</div><div class="why-title">Learn From Anywhere</div><div class="why-desc">Fully online and mobile-friendly. Study from Zimbabwe, UK, South Africa or anywhere worldwide.</div></div>
+      <div class="why-card"><div class="why-ico">💳</div><div class="why-title">Global Payments</div><div class="why-desc">PayPal, Visa, Mastercard and local options (EcoCash, Mukuru). International students welcome.</div></div>
+      <div class="why-card"><div class="why-ico">🆓</div><div class="why-title">Many Free Courses</div><div class="why-desc">Dozens of courses at zero cost — enrol, learn and download your certificate completely free.</div></div>
+      <div class="why-card"><div class="why-ico">✅</div><div class="why-title">AHRO &amp; CPD Approved</div><div class="why-desc">Accredited by AHRO and the CPD Standards Office — recognised by employers in Africa and the UK.</div></div>
+      <div class="why-card"><div class="why-ico">📱</div><div class="why-title">Mobile &amp; Desktop</div><div class="why-desc">Complete courses on phone, tablet or computer. Progress saves automatically across all devices.</div></div>
+      <div class="why-card"><div class="why-ico">🤝</div><div class="why-title">Expert-Led Content</div><div class="why-desc">All courses designed and delivered by Dr Barbara Nyagomo and verified industry professionals.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     TESTIMONIALS
+══════════════════════════════════════════ -->
+<section class="testi">
+  <div class="wrap">
+    <div style="text-align:center">
+      <p class="eyebrow">Student Success Stories</p>
+      <h2 class="sec-h">Transforming lives <em>across Africa</em></h2>
+    </div>
+    <div class="testi-grid">
+      <div class="tc">
+        <div class="tc-stars">★★★★★</div>
+        <p class="tc-quote">"The agribusiness programme completely changed my farming approach. I now run a profitable vegetable farm that supports my family and employs three community members. The certificate was recognised immediately by my local agricultural board."</p>
+        <div class="tc-author">
+          <div class="tc-av" style="background:var(--g7)">T</div>
+          <div><div class="tc-name">Tadiwa T.</div><div class="tc-role">Agribusiness Graduate · Zimbabwe</div></div>
+        </div>
+      </div>
+      <div class="tc">
+        <div class="tc-stars">★★★★★</div>
+        <p class="tc-quote">"Enrolling was instant — I was in the course within 2 minutes of signing up. The healthcare content is excellent and aligned with UK standards. Just like Caredemy but designed for our region. The certificate downloaded immediately."</p>
+        <div class="tc-author">
+          <div class="tc-av" style="background:var(--g6)">S</div>
+          <div><div class="tc-name">Sarah C.</div><div class="tc-role">Healthcare Graduate · Zimbabwe</div></div>
+        </div>
+      </div>
+      <div class="tc">
+        <div class="tc-stars">★★★★★</div>
+        <p class="tc-quote">"The soapmaking course was completely free. Within a month I was selling handmade soaps at the local market. I then enrolled in the perfume course and now run a small beauty business from home. Freshmo Academy changed everything."</p>
+        <div class="tc-author">
+          <div class="tc-av" style="background:var(--gold)">R</div>
+          <div><div class="tc-name">Reuel M.</div><div class="tc-role">Life Skills Graduate · Zimbabwe</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACCREDITATION ROW -->
+<div class="accred">
+  <div class="wrap">
+    <div class="accred-inner">
+      <div class="ab"><div class="ab-icon">✓</div><div class="ab-text"><strong>AHRO Accredited</strong><span>Agricultural Human Resources</span></div></div>
+      <div class="ab"><div class="ab-icon">📋</div><div class="ab-text"><strong>CPD Standards Office</strong><span>CPD Approved Provider</span></div></div>
+      <div class="ab"><div class="ab-icon">🛡️</div><div class="ab-text"><strong>Secure Payments</strong><span>PayPal &amp; SSL Encrypted</span></div></div>
+      <div class="ab"><div class="ab-icon">🏆</div><div class="ab-text"><strong>Instant Certificates</strong><span>Download same day</span></div></div>
+      <div class="ab"><div class="ab-icon">🌍</div><div class="ab-text"><strong>International Access</strong><span>Learn from anywhere</span></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     CTA
+══════════════════════════════════════════ -->
+<section class="cta-sec">
+  <div class="wrap">
+    <div class="cta-inner">
+      <h2 class="cta-h">Ready to start learning <em>today</em>?</h2>
+      <p class="cta-p">Join 1,500+ learners already transforming their careers and communities with Freshmo Academy. Many courses are 100% free — create your account in 2 minutes.</p>
+      <div class="cta-btns">
+        <a href="https://freshmo.pythonanywhere.com/dashboard/accounts/signup/student/" class="btn btn-xl btn-orange">Create Free Account</a>
+        <a href="https://freshmo.pythonanywhere.com/courses/"                           class="btn btn-xl btn-outline-white">Browse All 21 Courses</a>
+        <a href="https://freshmo.pythonanywhere.com/accounts/login/"                    class="btn btn-xl btn-white">Sign In to My Learning</a>
+      </div>
+      <div class="cta-reassure">
+        <span class="cta-re"><svg viewBox="0 0 16 16"><path d="M8 1l1.9 3.9L14 6.2l-3 2.9.7 4.1L8 11l-3.7 2.2.7-4.1-3-2.9 4.1-.3z"/></svg>No credit card for free courses</span>
+        <span class="cta-re"><svg viewBox="0 0 16 16"><path d="M8 1l1.9 3.9L14 6.2l-3 2.9.7 4.1L8 11l-3.7 2.2.7-4.1-3-2.9 4.1-.3z"/></svg>Instant access after enrolment</span>
+        <span class="cta-re"><svg viewBox="0 0 16 16"><path d="M8 1l1.9 3.9L14 6.2l-3 2.9.7 4.1L8 11l-3.7 2.2.7-4.1-3-2.9 4.1-.3z"/></svg>Certificate on completion</span>
+        <span class="cta-re"><svg viewBox="0 0 16 16"><path d="M8 1l1.9 3.9L14 6.2l-3 2.9.7 4.1L8 11l-3.7 2.2.7-4.1-3-2.9 4.1-.3z"/></svg>Cancel any time</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand-row">
+          <img src="images/logo.jpeg" alt="Freshmo" class="foot-brand-img" onerror="this.style.display='none'">
+          <span class="foot-brand-name">Freshmo Academy</span>
+        </div>
+        <p class="foot-desc">Empowering communities with practical, accredited online education in agribusiness, healthcare and entrepreneurship. Based in Zimbabwe, accessible worldwide.</p>
+        <div class="foot-socials">
+          <a href="https://www.facebook.com/profile.php?id=61587248252465" class="foot-soc" title="Facebook">f</a>
+          <a href="https://www.instagram.com/freshmoacademy/" class="foot-soc" title="Instagram">ig</a>
+          <a href="https://www.youtube.com/@FreshmoAcademy" class="foot-soc" title="YouTube">▶</a>
+      
+          <a href="https://wa.me/447765762236" class="foot-soc" title="WhatsApp">W</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="foot-col-h">Courses</div>
+        <ul class="foot-links">
+          <li><a href="https://freshmo.pythonanywhere.com/courses/category/agriculture/">Agriculture</a></li>
+          <li><a href="https://freshmo.pythonanywhere.com/courses/category/health/">Health &amp; Care</a></li>
+          <li><a href="https://freshmo.pythonanywhere.com/courses/category/lifeskills/">Life Skills</a></li>
+          <li><a href="https://freshmo.pythonanywhere.com/courses/">All 21 Courses</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="foot-col-h">Your Account</div>
+        <ul class="foot-links">
+          <li><a href="https://freshmo.pythonanywhere.com/dashboard/accounts/signup/student/">Create Free Account</a></li>
+          <li><a href="https://freshmo.pythonanywhere.com/accounts/login/">Sign In</a></li>
+          <li><a href="https://freshmo.pythonanywhere.com/dashboard/">My Dashboard</a></li>
+          <li><a href="https://freshmo.pythonanywhere.com/accounts/password/reset/">Reset Password</a></li>
+          <li><a href="https://freshmo.pythonanywhere.com/dashboard/accounts/signup/instructor/">Become an Instructor</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="foot-col-h">Get in Touch</div>
+        <div class="foot-contact-row">
+          <svg class="foot-ci" viewBox="0 0 16 16"><path d="M2 3h12v10H2V3zm6 5.3L3.5 5h9L8 8.3zM3 6.7V13l3.5-3L3 6.7zm10 0l-3.5 3 3.5 3V6.7zM9.5 10l-1.5 1-1.5-1L3 13h10L9.5 10z"/></svg>
+          <a href="mailto:bnyagomo@freshmoacademy.com" style="word-break:break-all">bnyagomo@freshmoacademy.com</a>
+        </div>
+        <div class="foot-contact-row">
+          <svg class="foot-ci" viewBox="0 0 16 16"><path d="M3 1l2.5 3-1.5 2s1 3 6 6l2-1.5L15 13l-2 2C4 15 1 3 1 3l2-2z"/></svg>
+          <a href="tel:+447765762236">+44 7765 762236</a>
+        </div>
+        <div class="foot-contact-row">
+          <svg class="foot-ci" viewBox="0 0 16 16"><path d="M8 1a5 5 0 00-4 8l-2 5 5-2a5 5 0 104-11z"/></svg>
+          <a href="https://wa.me/447765762236">WhatsApp Us</a>
+        </div>
+        <ul class="foot-links" style="margin-top:.85rem">
+          <li><a href="https://freshmo.pythonanywhere.com/dashboard/terms/">Terms of Service</a></li>
+          <li><a href="https://freshmo.pythonanywhere.com/dashboard/privacy/">Privacy Policy</a></li>
+          <li><a href="https://freshmo.pythonanywhere.com/dashboard/help/">Help Centre</a></li>
+          <li><a href="https://freshmo.pythonanywhere.com/dashboard/contact/">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>© 2026 Freshmo Academy of Agribusiness &amp; Innovation · All rights reserved</span>
+      <div class="cpd-pill">✓ AHRO Accredited &amp; CPD Approved Provider</div>
+      <div class="foot-bottom-links">
+        <a href="https://freshmo.pythonanywhere.com/dashboard/terms/">Terms</a>
+        <a href="https://freshmo.pythonanywhere.com/dashboard/privacy/">Privacy</a>
+        <a href="https://freshmo.pythonanywhere.com/dashboard/contact/">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Mobile menu
+function openMenu(){document.getElementById('mobMenu').classList.add('open');document.body.style.overflow='hidden'}
+function closeMenu(){document.getElementById('mobMenu').classList.remove('open');document.body.style.overflow=''}
+
+// Course filter
+function doFilter(cat,btn){
+  document.querySelectorAll('.fil').forEach(b=>b.classList.remove('on'));
+  btn.classList.add('on');
+  document.querySelectorAll('.cc').forEach(card=>{
+    const c=card.dataset.cat,p=card.dataset.price;
+    const show=cat==='all'||cat===c||(cat==='free'&&p==='free')||(cat==='paid'&&p==='paid');
+    card.classList.toggle('gone',!show);
+  });
+}
+
+// Scroll reveal
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.style.opacity='1';e.target.style.transform='translateY(0)'}});
+},{threshold:.08});
+document.querySelectorAll('.cc,.how-card,.cat-card,.why-card,.tc,.ab').forEach(el=>{
+  el.style.opacity='0';el.style.transform='translateY(16px)';
+  el.style.transition='opacity .5s ease,transform .5s ease';
+  obs.observe(el);
+});
+
+// Active nav link on scroll
+const sections=document.querySelectorAll('section[id]');
+window.addEventListener('scroll',()=>{
+  let cur='';
+  sections.forEach(s=>{if(window.scrollY>=s.offsetTop-100)cur=s.id});
+  document.querySelectorAll('.nl').forEach(l=>{
+    l.classList.toggle('on',l.getAttribute('href')==='#'+cur);
+  });
+},{passive:true});
+</script>
+</body>
+</html>
